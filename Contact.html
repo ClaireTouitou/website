@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photos - Claire Touitou</title>
+    <link rel="stylesheet" href="style.css"> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Gasoek+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&display=swap" rel="stylesheet">
+</head>
+<body class="photos-page">
+    <header>
+    <a href="index.html" class="logo">Claire Touitou</a>
+    <div class="nav-right">
+        <a href="https://www.instagram.com/vertclairee" target="_blank" class="instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <div class="dropdown">
+            <button class="dropbtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Projets.html">Projets</a>
+                <a href="Photos.html">Photos</a>
+                <a href="Propos.html">À Propos</a>
+                <a href="Contact.html">Contact</a>
+
+                <img src="Images/Photo48.jpg" alt="Menu Image" class="menu-image">
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="contact-container">
+        <h1>Claire Touitou</h1>
+        <p><a href="mailto:claire.touitou2@gmail.com">claire.touitou2@gmail.com</a></p>
+        <p><a href="tel:+33763410429">07 63 41 04 29</a></p>
+        <a href="https://www.instagram.com/vertclairee" target="_blank" class="contact-insta">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </main>
+
+    <script>
+    const dropBtn = document.querySelector('.dropbtn');
+    const dropContent = document.querySelector('.dropdown-content');
+
+    // Quand on clique sur le bouton (les trois traits)
+    dropBtn.addEventListener('click', function(e) {
+        e.stopPropagation(); // Empêche le clic de se propager
+        dropContent.classList.toggle('show'); // Ajoute ou enlève la classe 'show'
+    });
+
+    // Quand on clique n'importe où ailleurs sur la page, on ferme le menu
+    window.addEventListener('click', function() {
+        if (dropContent.classList.contains('show')) {
+            dropContent.classList.remove('show');
+        }
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photos - Claire Touitou</title>
+    <link rel="stylesheet" href="style.css"> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Gasoek+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&display=swap" rel="stylesheet">
+</head>
+<body class="photos-page">
+    <header>
+    <a href="index.html" class="logo">Claire Touitou</a>
+    <div class="nav-right">
+        <a href="https://www.instagram.com/vertclairee" target="_blank" class="instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <div class="dropdown">
+            <button class="dropbtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Projets.html">Projets</a>
+                <a href="Photos.html">Photos</a>
+                <a href="Propos.html">À Propos</a>
+                <a href="Contact.html">Contact</a>
+
+                <img src="Images/Photo48.jpg" alt="Menu Image" class="menu-image">
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="propos-section">
+        <div class="propos-container">
+            <div class="propos-image">
+                <img src="Images/Photo60.jpg" alt="Claire Touitou">
+            </div>
+
+            <div class="propos-text">
+                <h1>À PROPOS</h1>
+                <p>
+                   Diplômée d’un bachelor en technique de l’image à l’EICAR, j’ai poursuivi mon parcours d'abord en stage puis en CDD au département caméra de RVZ, où j’ai pu approfondir et compléter ma formation.
+                </p>
+                <p>
+                    Aujourd’hui seconde et troisième assistante caméra, je cultive également ma sensibilité visuelle à travers la photographie, notamment lors de mes voyages.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Script pour le menu (identique aux autres pages)
+        const dropBtn = document.querySelector('.dropbtn');
+        const dropContent = document.querySelector('.dropdown-content');
+        dropBtn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            dropContent.classList.toggle('show');
+        });
+        window.addEventListener('click', function() {
+            if (dropContent.classList.contains('show')) {
+                dropContent.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>

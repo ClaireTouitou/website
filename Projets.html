@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photos - Claire Touitou</title>
+    <link rel="stylesheet" href="style.css"> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Gasoek+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&display=swap" rel="stylesheet">
+</head>
+<body class="photos-page">
+    <header>
+    <a href="index.html" class="logo">Claire Touitou</a>
+    <div class="nav-right">
+        <a href="https://www.instagram.com/vertclairee" target="_blank" class="instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <div class="dropdown">
+            <button class="dropbtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Projets.html">Projets</a>
+                <a href="Photos.html">Photos</a>
+                <a href="Propos.html">À Propos</a>
+                <a href="Contact.html">Contact</a>
+
+                <img src="Images/Photo48.jpg" alt="Menu Image" class="menu-image">
+            </div>
+        </div>
+    </div>
+</header>
+
+    <div class="photos-grid">
+    <div class="photo-item">
+        <a href="https://www.youtube.com/watch?v=5Bq-P87gwDY" target="_blank">
+        <img src="Images/Photo50.jpg" alt="Photo 1">
+        <div class="photo-overlay"><span class="photo-info">2nde A.C & DIT<br>Réalisateur : Jorge Laplace<br>Producteur : Pedro Temboury</span></div>
+    </a></div>
+
+    <div class="photo-item landscape">
+        <a href="https://www.youtube.com/watch?v=35R4i2slMts" target="_blank">
+        <img src="Images/Photo53.jpg" alt="Photo 2">
+        <div class="photo-overlay"><span class="photo-info">3ème A.C<br>Publicité Burger King x Stranger Things<br>Réalisateur : Christophe Deroo<br>DOP : Mélodie Preel, AFC<br>Production : Caviar Paris</span></div>
+    </a></div>
+
+    <div class="photo-item">
+        <img src="Images/Photo52.jpg" alt="Photo 3">
+        <div class="photo-overlay"><span class="photo-info">2nde A.C<br>Publicité ECCO<br>Photographe : Victor Brun<br>DOP : Vincent Weiler<br>Production : Lovecraft</span></div>
+    </div>
+
+    <div class="photo-item landscape">
+        <a href="https://www.youtube.com/watch?v=4SSelvrqcco" target="_blank">
+        <img src="Images/Photo54.jpg" alt="Photo 4">
+        <div class="photo-overlay"><span class="photo-info">3ème A.C<br>Clip Cette Vie de Clara Lucciani<br>Réalisatrice : Rosalie Charrier<br>DOP : Paloma Pineda<br>Porduction : Partizan X KTGB</span></div>
+    </a></div>
+
+      <div class="photo-item landscape">
+        <a href="https://www.youtube.com/watch?v=YQDuDt43o9s" target="_blank">
+        <img src="Images/Photo51.jpg" alt="Photo 5">
+        <div class="photo-overlay"><span class="photo-info">2nde A.C<br>Clip Crever trop tôt de Gabriel Ajar<br>Réalisatrice : Lou Chrétien<br>DOP : Nathan Jungfer</span></div>
+    </a></div>
+
+    <div class="photo-item landscape">
+        <a href="https://www.youtube.com/watch?v=hKfco8mRCz4" target="_blank">
+        <img src="Images/Photo58.jpg" alt="Photo 6">
+        <div class="photo-overlay"><span class="photo-info">2nde A.C<br>Publicité Lillyskin<br>Réalisatrice : Abigaëlle Lucht<br>DOP : Loévenn Gautier</span></div>
+        </a></div>
+
+    <div class="photo-item landscape">
+        <a href="https://www.youtube.com/watch?v=6CRUNMzEMV0" target="_blank">
+        <img src="Images/Photo57.jpg" alt="Photo 7">
+        <div class="photo-overlay"><span class="photo-info">1ère A.C<br>Court métrage Bleu Saumon<br>Réalisatrice : Marguerite Janniaux<br>DOP : Noa Bouchon</span></div>
+    </a></div>
+
+    <div class="photo-item square centered-row">
+        <img src="Images/Photo55.jpeg" alt="Photo 8">
+        <div class="photo-overlay"><span class="photo-info">2nde A.C<br>Publicité Element Brand<br>Réalisateur : Guillaume Quéré<br>DOP : Théo Reynal<br>Production : Caviar Paris<br>-En post Production-</span></div>
+    </div> 
+
+    <div class="photo-item square centered-row">
+        <img src="Images/photo56.png" alt="Photo 9">
+        <div class="photo-overlay"><span class="photo-info">2nde A.C<br>Publicité Coiff&Co<br>Réalisateur : Augustin Lacape<br>DOP : Théo Reynal<br>Production : La Barone<br>-En post Production-</span></div>
+    </div>
+
+     <div class="photo-item square centered-row">
+        <img src="Images/Photo59.jpg" alt="Projet 10">
+        <div class="photo-overlay"><span class="photo-info">2nde A.C<br>Publicité EDF x Disney<br>Réalisatrice : Noémie Saglio<br>DOP : Théo Reynal<br>Production : Kids<br>-En post Production-</span></div>
+    </div>
+</div>
+    
+</div>
+<script>
+    const dropBtn = document.querySelector('.dropbtn');
+    const dropContent = document.querySelector('.dropdown-content');
+
+    // Quand on clique sur le bouton (les trois traits)
+    dropBtn.addEventListener('click', function(e) {
+        e.stopPropagation(); // Empêche le clic de se propager
+        dropContent.classList.toggle('show'); // Ajoute ou enlève la liste
+    });
+
+    // Quand on clique n'importe où ailleurs sur la page, on ferme le menu
+    window.addEventListener('click', function() {
+        if (dropContent.classList.contains('show')) {
+            dropContent.classList.remove('show');
+        }
+    });
+</script>
+</body>
+</html>
